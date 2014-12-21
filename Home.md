@@ -6,6 +6,6 @@ Node Compiler is a flexible single page application compiler that supports a num
 
 ###### Getting Started
 
-- [Quick Start](../Quick-Start)
-- [Configuration Object](../Configuration-Object)
-- [Command Line Interface](../Command-Line-Interface)
+- [Quick Start](./Quick-Start)
+- [Configuration Object](./Configuration-Object)
+- [Command Line Interface](./Command-Line-Interface)
