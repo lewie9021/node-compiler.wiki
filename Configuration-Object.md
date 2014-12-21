@@ -1,4 +1,4 @@
-The configuration object is a required part of the compiler and controls how it should behave. The compiler can obtain the configuration via an object literal or via a path to a JSON file. The root of the configuration object is rather simple. The 'name' property defines the name of the project. 'directory' is an absolute path to the root of the project (note: paths defined within the configuration object will base their value from this path).
+The configuration object is a required part of the compiler and controls how it should behave. The compiler can obtain the configuration via an object literal or via a path to a JSON file. The root of the configuration object is rather simple. The 'name' property defines the name of the project while the 'directory' property is an absolute path to the root of the project (note: other paths defined within the configuration object will base their value from this path).
 
 ```json
 {
@@ -17,7 +17,7 @@ The configuration object is a required part of the compiler and controls how it 
 
 #### Modes
 
-A project may require more than ones compilation mode. This would be the case when publishing your application live. You may choose to minify your code in a 'live' mode where as within development you will want the code to be readable for debugging purposes. An example of a mode can be found below:
+A project may require more than ones compilation mode. This may be the case when publishing your application live. You may choose to minify your code in a 'live' mode whereas in development, you may want the code to be readable for debugging purposes. An example of a mode can be found below:
 
 ```json
 {
@@ -31,7 +31,7 @@ The 'id' property is a unique identifier within the project to allow reference w
 
 #### Profiles
 
-Profiles are a wrapper for targets and configure how they are outputted.
+A profile acts as a wrapper for targets and configures how they are outputted.
 
 ```json
 {
