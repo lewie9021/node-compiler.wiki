@@ -1,3 +1,10 @@
+#### v0.3.0
+
+- Moved Logger out of global scope to now be a part of each object's logger property.
+- Fixed a bug with the logging of files when in non-concatenation mode. Their file extensions would simply mirror without taking into account the outputExtension property.
+- Logs are now saved to the directory specified at the root of the configuration object.
+- Created a GitHub wiki to explain the compiler in more detail.
+
 #### v0.2.7
 
 - Revised the command line interface to now use the 'commander' module.
