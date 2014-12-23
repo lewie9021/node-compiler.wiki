@@ -1,7 +1,5 @@
 - A GUI to make creating the configuration object much more user friendly.
 - Integrate Less, Handlebars, and Jade.
-- Emit an error event when an integration throws when processing a file.
-- Modify the info log when the monitor fires a change event to render a path relative to the root directory.
 - Make integrations optional rather than installing them all.
 - Make a start on unit testing with Mocha, Chai, and Sinon.
 - Improve (standardise) error reporting.
