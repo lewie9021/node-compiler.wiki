@@ -1,3 +1,9 @@
+#### v0.3.1
+
+- Modified the info log when the monitor fires a change/create/delete
+event to render a path relative to the root directory.
+- Plugins now emit an error event when they fail to compile.
+
 #### v0.3.0
 
 - Moved Logger out of global scope to now be a part of each object's logger property.
