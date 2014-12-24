@@ -1,3 +1,9 @@
+#### v0.3.2
+
+- Fixed a bug with plugin logging. This was due to a recent fix when a profile isn't in concatenation mode. When the file was processed, the log will display the wrong file extension.
+- Simplified error logging since the attempt to parse some errors from certain integrations.
+- Bumped version to v0.3.2.
+
 #### v0.3.1
 
 - Modified the info log when the monitor fires a change/create/delete
