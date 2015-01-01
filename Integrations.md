@@ -36,11 +36,24 @@ jade.render = function(template, data) {
 | --- | ----------- |
 | relativePath | Modifies the template name to mirror it's path relative to the target directory, swapping slashes for dashes. |
 | paths | Prints the original path in a comment at the top of each file. |
+
 #### JavaScript
 
 | Option | Description |
 | --- | ----------- |
 | minify | Compresses the JavaScript to reduce file size. |
+| paths | Prints the original path in a comment at the top of each file. |
+
+#### Less
+
+> Less is a CSS pre-processor adding features that allow variables, mixins, functions and many other techniques to make CSS that is more maintainable, themable and extendable.
+
+This plugin works similar to Sass. However, partials work differently in Less. Since the compiler can't differentiate between partials and main files, partials are required to prefix an underscore to prevent their contents from being compiled. In a later version, this may become an optional restraint.
+
+| Option | Description |
+| --- | ----------- |
+| includePaths | An array of paths to look for any @imported files. |
+| compress | Determines if the output CSS is compressed. |
 | paths | Prints the original path in a comment at the top of each file. |
 
 #### Sass
