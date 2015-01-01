@@ -19,6 +19,23 @@ There are a number of integrations for the compiler. Below is the full list of t
 | relativePath | Modifies the template name to mirror it's path relative to the target directory, swapping slashes for dashes. |
 | paths | Prints the original path in a comment at the top of each file. |
 
+#### Jade
+
+> Jade is a high performance template engine heavily influenced by Haml and implemented with JavaScript for node and browsers.
+
+This plugin works similar to DustJS. However, additional code will need to be added to the Jade run-time library to execute the templates using the compiler. Templates will be added to the global jade object under it's 'templates' property. Below is the snippet of code that enables rendering of Jade templates processed by the compiler:
+
+```javascript
+jade.templates = {};
+jade.render = function(template, data) {
+    return jade.templates[template](data);
+};
+```
+
+| Option | Description |
+| --- | ----------- |
+| relativePath | Modifies the template name to mirror it's path relative to the target directory, swapping slashes for dashes. |
+| paths | Prints the original path in a comment at the top of each file. |
 #### JavaScript
 
 | Option | Description |
