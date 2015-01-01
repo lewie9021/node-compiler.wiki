@@ -1,3 +1,7 @@
+#### v0.4.0
+
+- Added support for the Jade templating engine.
+
 #### v0.3.2
 
 - Fixed a bug with plugin logging. This was due to a recent fix when a profile isn't in concatenation mode. When the file was processed, the log will display the wrong file extension.
