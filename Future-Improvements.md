@@ -1,5 +1,5 @@
 - A GUI to make creating the configuration object much more user friendly.
-- Integrate Less, Handlebars, and Jade.
+- Integrate Less and Handlebars.
 - Make integrations optional rather than installing them all.
 - Make a start on unit testing with Mocha, Chai, and Sinon.
 - Improve (standardise) error reporting.
