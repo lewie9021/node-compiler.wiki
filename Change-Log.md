@@ -1,3 +1,7 @@
+#### v0.4.1
+
+- Added support for Less, a CSS pre-processor.
+
 #### v0.4.0
 
 - Added support for the Jade templating engine.
