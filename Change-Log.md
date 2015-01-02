@@ -1,3 +1,7 @@
+#### v0.4.2
+
+- Minor changes to the package.json file.
+
 #### v0.4.1
 
 - Added support for Less, a CSS pre-processor.
