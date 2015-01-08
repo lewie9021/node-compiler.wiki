@@ -1,3 +1,7 @@
+#### v0.5.0
+
+- Integrations are now optional. Unlike before, when the compiler is installed, you will be prompted to list the integrations you wish to use. Once chosen, the relative dependencies are installed.
+
 #### v0.4.2
 
 - Minor changes to the package.json file.
