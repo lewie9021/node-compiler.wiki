@@ -3,3 +3,4 @@
 - Improve the wiki to include a number of different examples.
 - Make a start on unit testing with Mocha, Chai, and Sinon.
 - Improve (standardise) error reporting.
+- Rewrite in CoffeeScript.
