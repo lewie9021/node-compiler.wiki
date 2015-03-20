@@ -4,3 +4,4 @@
 - Make a start on unit testing with Mocha, Chai, and Sinon.
 - Improve (standardise) error reporting.
 - Rewrite in CoffeeScript.
+- Remove the concept of compile modes. It should be a per-file basis.
