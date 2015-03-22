@@ -6,3 +6,4 @@
 - Rewrite in CoffeeScript.
 - Remove the concept of compile modes. It should be a per-file basis.
 - Support source mapping for JS, CoffeeScript, and SASS when concatenation is enabled.
+- Update dependencies.
